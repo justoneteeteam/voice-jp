@@ -1,0 +1,36 @@
+
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download
+[1A[2K  1) [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4322/
+    Call log:
+    [2m  - navigating to "http://localhost:4322/", waiting until "load"[22m
+
+
+      2 |
+      3 | test('audio generation UI flow from text input to WAV download', async ({ page }) => {
+    > 4 |   await page.goto('/');
+        |              ^
+      5 |
+      6 |   // 1. Enter text
+      7 |   const textarea = page.locator('textarea');
+        at D:\Codebase\VoiceboxJP\web\tests\e2e\audio_generation.spec.ts:4:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\error-context.md
+
+
+[1A[2K  1 failed
+    [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download 
+
+  Serving HTML report at http://localhost:9323. Press Ctrl+C to quit.
+Terminate batch job (Y/N)? 

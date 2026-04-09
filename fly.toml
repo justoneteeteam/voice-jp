@@ -1,0 +1,41 @@
+# ─────────────────────────────────────────────
+# VoiceboxJP — Fly.io Configuration
+# Deploy: fly deploy
+# ─────────────────────────────────────────────
+
+app = "voiceflow-api"
+primary_region = "nrt"   # Tokyo — lowest latency for JP users
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  VOICEVOX_URL = "http://127.0.0.1:50021"
+  API_HOST = "127.0.0.1"
+  API_PORT = "8000"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [http_service.concurrency]
+    type = "requests"
+    hard_limit = 50
+    soft_limit = 30
+
+# Health check — hits the API through Nginx
+[http_service.checks]
+  [http_service.checks.health]
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "60s"
+    method = "GET"
+    path = "/api/health"
+
+[[vm]]
+  memory = "2gb"
+  cpu_kind = "shared"
+  cpus = 2

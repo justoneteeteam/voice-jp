@@ -1,0 +1,59 @@
+---
+/**
+ * ComparisonTable — Feature comparison between VoiceFlow and alternatives.
+ */
+const features = [
+  { label: "日本語アニメ音声", voiceflow: true, others: "△ 一部対応" },
+  { label: "ずんだもん対応", voiceflow: true, others: "✕" },
+  { label: "コマンド一発生成", voiceflow: true, others: "✕ GUI操作必要" },
+  { label: "REST API", voiceflow: true, others: "△ 有料プラン" },
+  { label: "ゆっくり実況モード", voiceflow: true, others: "✕" },
+  { label: "GPU不要", voiceflow: true, others: "△ 要GPU推奨" },
+  { label: "オープンソース", voiceflow: true, others: "✕ 商用ライセンス" },
+  { label: "Docker対応", voiceflow: true, others: "✕" },
+];
+---
+
+<div class="w-full overflow-hidden rounded-3xl border border-outline-variant/30 bg-white shadow-sm" id="comparison-table">
+  <table class="w-full">
+    <thead>
+      <tr class="bg-primary-container/30">
+        <th class="text-left px-6 py-4 text-sm font-bold text-on-background font-[var(--font-headline)]">
+          機能
+        </th>
+        <th class="text-center px-6 py-4 text-sm font-bold text-primary font-[var(--font-headline)]">
+          🎙️ VoiceFlow AI
+        </th>
+        <th class="text-center px-6 py-4 text-sm font-bold text-on-surface-variant font-[var(--font-headline)]">
+          他社ツール
+        </th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-outline-variant/20">
+      {
+        features.map((f) => (
+          <tr class="hover:bg-surface-container/30 transition-smooth">
+            <td class="px-6 py-3.5 text-sm text-on-background">{f.label}</td>
+            <td class="px-6 py-3.5 text-center">
+              {f.voiceflow ? (
+                <span class="inline-flex items-center gap-1 text-primary font-semibold text-sm">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                    <path
+                      fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                  対応
+                </span>
+              ) : (
+                <span class="text-on-surface-variant text-sm">✕</span>
+              )}
+            </td>
+            <td class="px-6 py-3.5 text-center text-sm text-on-surface-variant">{f.others}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

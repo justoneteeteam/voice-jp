@@ -1,0 +1,42 @@
+﻿[34mΓû╢ Astro collects anonymous usage data.[39m
+  This information helps us improve Astro.
+  Run "astro telemetry disable" to opt-out.
+  [36m[4mhttps://astro.build/telemetry[24m[39m
+
+[?25lΓùÆ  Resolving packages[1G[JΓùÉ  Resolving packages[1G[JΓùô  Resolving packages[1G[JΓùæ  Resolving packages[1G[JΓùÆ  Resolving packages[1G[JΓùÉ  Resolving packages[1G[JΓùô  Resolving packages[1G[JΓùæ  Resolving packages[1G[JΓùç  Resolved packages.
+[?25h
+  [35mAstro will run the following command:[39m
+  [2mIf you skip this step, you can always run it yourself later[22m
+Γò¡ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé  [1mnpm[22m i [36m@tailwindcss/vite@^4.2.2 tailwindcss@^4.2.2[39m   Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+[?25lΓùÆ  Installing dependencies[1G[JΓùÉ  Installing dependencies[1G[JΓùô  Installing dependencies[1G[JΓùæ  Installing dependencies[1G[JΓùÆ  Installing dependencies[1G[JΓùÉ  Installing dependencies[1G[JΓùô  Installing dependencies[1G[JΓùæ  Installing dependencies[1G[JΓùÆ  Installing dependencies.[1G[JΓùÉ  Installing dependencies.[1G[JΓùô  Installing dependencies.[1G[JΓùæ  Installing dependencies.[1G[JΓùÆ  Installing dependencies.[1G[JΓùÉ  Installing dependencies.[1G[JΓùô  Installing dependencies.[1G[JΓùæ  Installing dependencies.[1G[JΓùÆ  Installing dependencies..[1G[JΓùÉ  Installing dependencies..[1G[JΓùô  Installing dependencies..[1G[JΓùæ  Installing dependencies..[1G[JΓùÆ  Installing dependencies..[1G[JΓùÉ  Installing dependencies..[1G[JΓùô  Installing dependencies..[1G[JΓùæ  Installing dependencies..[1G[JΓùÆ  Installing dependencies...[1G[JΓùÉ  Installing dependencies...[1G[JΓùô  Installing dependencies...[1G[JΓùæ  Installing dependencies...[1G[JΓùÆ  Installing dependencies...[1G[JΓùÉ  Installing dependencies...[1G[JΓùô  Installing dependencies...[1G[JΓùæ  Installing dependencies...[1G[JΓùÆ  Installing dependencies...[1G[JΓùÉ  Installing dependencies[1G[JΓùô  Installing dependencies[1G[JΓùæ  Installing dependencies[1G[JΓùÆ  Installing dependencies[1G[JΓùÉ  Installing dependencies[1G[JΓùô  Installing dependencies[1G[JΓùæ  Installing dependencies[1G[JΓùÆ  Installing dependencies[1G[JΓùÉ  Installing dependencies.[1G[JΓùô  Installing dependencies.[1G[JΓùæ  Installing dependencies.[1G[JΓùÆ  Installing dependencies.[1G[JΓùÉ  Installing dependencies.[1G[JΓùô  Installing dependencies.[1G[JΓùæ  Installing dependencies.[1G[JΓùÆ  Installing dependencies.[1G[JΓùÉ  Installing dependencies..[1G[JΓùô  Installing dependencies..[1G[JΓùæ  Installing dependencies..[1G[JΓùÆ  Installing dependencies..[1G[JΓùÉ  Installing dependencies..[1G[JΓùô  Installing dependencies..[1G[JΓùæ  Installing dependencies..[1G[JΓùÆ  Installing dependencies..[1G[JΓùÉ  Installing dependencies...[1G[JΓùô  Installing dependencies...[1G[JΓùæ  Installing dependencies...[1G[JΓùÆ  Installing dependencies...[1G[JΓùÉ  Installing dependencies...[1G[JΓùô  Installing dependencies...[1G[JΓùæ  Installing dependencies...[1G[JΓùç  Dependencies installed.
+[?25h
+  [35mAstro will scaffold [32m./src/styles/global.css[35m.[39m
+
+
+  [35mAstro will make the following changes to your config file:[39m
+Γò¡ΓöÇastro.config.mjsΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé  /[32m/ [39m@ts-check                                  Γöé
+Γöé  import { defineConfig [32m}[39m from 'astro/config';  Γöé
+Γöé                                                Γöé
+Γöé  [32mimport tailwindcss from '@tailwindcss[39m/[32mvite';[39m  Γöé
+Γöé                                                Γöé
+Γöé  // https://astro.build/config                 Γöé
+Γöé  export default defineConfig({                 Γöé
+Γöé    [32mvite: {[39m                                     Γöé
+Γöé  [32m    plugins: [tailwindcss()][39m                  Γöé
+Γöé  [32m  [39m}                                           Γöé
+Γöé  });                                           Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+  
+  [42m[30m success [39m[49m [32mAdded the following integration to your project:
+  - tailwind[39m
+  
+  [43m[30m action required [39m[49m [33mYou must import your Tailwind stylesheet, e.g. in a shared layout:
+[39m
+Γò¡ΓöÇsrc/layouts/Layout.astroΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé  ---                             Γöé
+Γöé  [32mimport '../styles/global.css'[39m   Γöé
+Γöé  ---                             Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»

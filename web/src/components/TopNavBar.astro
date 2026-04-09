@@ -1,0 +1,50 @@
+---
+/**
+ * TopNavBar — Fixed glassmorphism navigation bar.
+ */
+---
+
+<nav class="fixed top-0 left-0 right-0 z-50 glass" id="top-nav">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="/" class="flex items-center gap-2 group" id="nav-logo">
+        <span class="text-2xl">🎙️</span>
+        <span
+          class="text-xl font-bold font-[var(--font-headline)] text-primary transition-smooth group-hover:text-primary-light"
+        >
+          VoiceFlow AI
+        </span>
+      </a>
+
+      <!-- Nav links (desktop) -->
+      <div class="hidden md:flex items-center gap-8">
+        <a
+          href="#voices"
+          class="text-sm font-medium text-on-surface-variant hover:text-primary transition-smooth"
+          >キャラクター</a
+        >
+        <a
+          href="#workflow"
+          class="text-sm font-medium text-on-surface-variant hover:text-primary transition-smooth"
+          >使い方</a
+        >
+        <a
+          href="#comparison"
+          class="text-sm font-medium text-on-surface-variant hover:text-primary transition-smooth"
+          >比較</a
+        >
+      </div>
+
+      <!-- CTA button -->
+      <a
+        href="#cta"
+        class="hero-gradient text-white text-sm font-semibold px-5 py-2.5 rounded-full
+               shadow-lg hover:shadow-xl hover:scale-[1.02] active:scale-95 transition-smooth"
+        id="nav-cta"
+      >
+        無料で始める
+      </a>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,30 @@
+
+Running 1 test using 1 worker
+
+Terminate batch job (Y/N)?   ✘  1 [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download (22.3s)
+
+
+  1) [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download 
+
+    Test was interrupted.
+
+    Error: page.waitForEvent: Target page, context or browser has been closed
+    =========================== logs ===========================
+    waiting for event "download"
+    ============================================================
+
+      33 |   // Set up download listener before clicking the captcha,
+      34 |   // since the download is automatically triggered after a timeout.
+    > 35 |   const downloadPromise = page.waitForEvent('download');
+         |                                ^
+      36 |   
+      37 |   await captchaCheck.click();
+      38 |
+        at D:\Codebase\VoiceboxJP\web\tests\e2e\audio_generation.spec.ts:35:32
+
+    Error: browserContext.close: Target page, context or browser has been closed
+
+    Error Context: test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\error-context.md
+
+  1 interrupted
+    [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download 

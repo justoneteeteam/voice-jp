@@ -1,0 +1,25 @@
+﻿
+> web@0.0.1 build
+> astro build
+
+[2m21:59:02[22m [34m[types][39m Generated [2m1.25s[22m
+[2m21:59:02[22m [34m[build][39m output: [34m"static"[39m
+[2m21:59:02[22m [34m[build][39m mode: [34m"static"[39m
+[2m21:59:02[22m [34m[build][39m directory: [34mD:\Codebase\VoiceboxJP\web\dist\[39m
+[2m21:59:02[22m [34m[build][39m Collecting build info...
+[2m21:59:02[22m [34m[build][39m [32mΓ£ô Completed in 1.26s.[39m
+[2m21:59:02[22m [34m[build][39m Building static entrypoints...
+[33m[1m21:59:02[22m [WARN] [vite][39m [33m[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+[39m
+[33m[1m21:59:03[22m [WARN] [vite][39m [33m"matchHostname", "matchPathname", "matchPort" and "matchProtocol" are imported from external module "@astrojs/internal-helpers/remote" but never used in "node_modules/astro/dist/assets/utils/index.js".[39m
+[2m21:59:03[22m [34m[vite][39m [32mΓ£ô built in 929ms[39m
+[2m21:59:03[22m [34m[vite][39m [32mΓ£ô built in 8ms[39m
+[2m21:59:03[22m [34m[build][39m Rearranging server assets...
+
+[42m[30m generating static routes [39m[49m
+[2m21:59:03[22m   [34mΓö£ΓöÇ[39m [2m/index.html[22m [2m(+16ms)[22m 
+[2m21:59:03[22m [32mΓ£ô Completed in 37ms.
+[39m
+[2m21:59:03[22m [34m[build][39m [32mΓ£ô Completed in 1.05s.[39m
+[2m21:59:03[22m [34m[build][39m 1 page(s) built in [1m2.31s[22m
+[2m21:59:03[22m [34m[build][39m [1mComplete![22m

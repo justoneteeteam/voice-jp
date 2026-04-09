@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap");
+@import "tailwindcss";
+
+/* ============================================
+   VoiceFlow AI — Design Tokens (MD3 inspired)
+   ============================================ */
+
+@theme {
+  --color-primary: #583DFF;
+  --color-primary-light: #9c93ff;
+  --color-primary-container: #e8e4ff;
+  --color-surface: #fbf4ff;
+  --color-surface-container: #eee4ff;
+  --color-on-background: #33284f;
+  --color-on-surface-variant: #61557f;
+  --color-tertiary: #b10072;
+  --color-outline-variant: #b4a6d5;
+  --color-dark-card: #12062c;
+  --color-dark-surface: #1a0e33;
+
+  --font-headline: "Plus Jakarta Sans", "Noto Sans JP", system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", "Noto Sans JP", system-ui, sans-serif;
+}
+
+/* Global resets */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-on-background);
+  background-color: var(--color-surface);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-headline);
+  line-height: 1.2;
+}
+
+/* Hero gradient utility */
+.hero-gradient {
+  background: linear-gradient(135deg, #583dff 0%, #9c93ff 100%);
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(251, 244, 255, 0.72);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(180, 166, 213, 0.25);
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Glow effect */
+.glow-primary {
+  box-shadow: 0 0 30px rgba(88, 61, 255, 0.25), 0 0 60px rgba(88, 61, 255, 0.1);
+}
+
+/* Waveform bar animation */
+@keyframes waveform {
+  0%,
+  100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-waveform {
+  animation: waveform 1.2s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Stagger delays */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }

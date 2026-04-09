@@ -1,0 +1,42 @@
+# VoiceFlow AI
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Environment
+.env
+
+# Output
+output/
+*.wav
+*.mp3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (web frontend)
+web/node_modules/
+web/dist/
+web/.astro/
+
+# Large Engine Files
+voicevox_engine/
+voicevox_engine-windows-*.zip
+*.zip
+*.log
+*.appx
+*.7z.*
+*.7z

@@ -1,0 +1,41 @@
+
+Running 1 test using 1 worker
+
+  ✘  1 [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download (7.2s)
+
+
+  1) [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('27 / 500 文字')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByText('27 / 500 文字')[22m
+
+
+      14 |
+      15 |   // Verify React state updated by checking the character counter
+    > 16 |   await expect(page.getByText('27 / 500 文字')).toBeVisible();
+         |                                               ^
+      17 |
+      18 |   // 2. Click generate button
+      19 |   const generateBtn = page.locator('button', { hasText: '音声を生成' });
+        at D:\Codebase\VoiceboxJP\web\tests\e2e\audio_generation.spec.ts:16:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download 

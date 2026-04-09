@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceflow-ai"
+version = "0.1.0"
+description = "CLI-first Japanese anime-style voice generation powered by VOICEVOX"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "VoiceFlow AI Team"},
+]
+keywords = ["tts", "voicevox", "japanese", "anime", "voice", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "click>=8.1,<9",
+    "httpx>=0.27,<1",
+    "fastapi>=0.111,<1",
+    "uvicorn>=0.30,<1",
+    "pydantic>=2.7,<3",
+    "pydantic-settings>=2.0,<3",
+    "pydub>=0.25,<1",
+    "soundfile>=0.12,<1",
+    "rich>=13,<14",
+    "python-dotenv>=1.0,<2",
+    "numpy>=1.24,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<9",
+    "pytest-asyncio>=0.23,<1",
+    "respx>=0.21,<1",
+    "ruff>=0.4,<1",
+    "pre-commit>=3.0,<4",
+]
+
+[project.scripts]
+voiceflow = "voiceflow.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["voiceflow*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "A", "SIM"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

@@ -1,0 +1,43 @@
+
+Running 1 test using 1 worker
+
+  ✘  1 [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download (6.2s)
+
+
+  1) [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).not.[22mtoBeDisabled[2m([22m[2m)[22m failed
+
+    Locator:  locator('button').filter({ hasText: '音声を生成' })
+    Expected: not disabled
+    Received: disabled
+    Timeout:  5000ms
+
+    Call log:
+    [2m  - Expect "not toBeDisabled" with timeout 5000ms[22m
+    [2m  - waiting for locator('button').filter({ hasText: '音声を生成' })[22m
+    [2m    9 × locator resolved to <button disabled>…</button>[22m
+    [2m      - unexpected value "disabled"[22m
+
+
+      11 |   // 2. Click generate button
+      12 |   const generateBtn = page.locator('button', { hasText: '音声を生成' });
+    > 13 |   await expect(generateBtn).not.toBeDisabled();
+         |                                 ^
+      14 |   await generateBtn.click();
+      15 |
+      16 |   // 3. Wait for generation to finish (progress bar completes).
+        at D:\Codebase\VoiceboxJP\web\tests\e2e\audio_generation.spec.ts:13:33
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\audio_generation-audio-gen-91b55--text-input-to-WAV-download-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\e2e\audio_generation.spec.ts:3:1 › audio generation UI flow from text input to WAV download 

@@ -1,0 +1,58 @@
+---
+/**
+ * CTABanner — Full-width gradient call-to-action section.
+ */
+---
+
+<section class="relative overflow-hidden rounded-[2.5rem] hero-gradient px-8 py-16 md:py-20 text-center" id="cta">
+  <!-- Decorative mic icon -->
+  <div class="absolute -right-10 -top-10 opacity-10 pointer-events-none">
+    <svg class="w-64 h-64 text-white" fill="currentColor" viewBox="0 0 24 24">
+      <path
+        d="M12 14c1.66 0 2.99-1.34 2.99-3L15 5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7z"
+      ></path>
+    </svg>
+  </div>
+
+  <!-- Decorative circle -->
+  <div class="absolute -left-20 -bottom-20 w-60 h-60 rounded-full bg-white/5 pointer-events-none"></div>
+
+  <div class="relative z-10 max-w-2xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-white font-[var(--font-headline)] mb-4">
+      今すぐ、アニメ音声を<br class="md:hidden" />生成しよう
+    </h2>
+    <p class="text-white/80 text-lg mb-8 max-w-lg mx-auto">
+      コマンド一発でずんだもんの音声を作成。<br />
+      YouTube・TikTokのナレーションに最適。
+    </p>
+
+    <!-- Code snippet -->
+    <div
+      class="inline-block bg-black/20 rounded-xl px-5 py-3 mb-8 text-left backdrop-blur-sm
+             border border-white/10"
+    >
+      <code class="text-sm text-white/90 font-mono">
+        pip install voiceflow-ai
+      </code>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a
+        href="https://github.com/your-org/voiceflow-ai"
+        class="bg-white text-primary font-bold px-8 py-3.5 rounded-full text-base
+               shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-smooth"
+        id="cta-github"
+      >
+        GitHub で始める →
+      </a>
+      <a
+        href="#workflow"
+        class="text-white/90 font-medium px-6 py-3.5 rounded-full border border-white/30
+               hover:bg-white/10 transition-smooth"
+        id="cta-docs"
+      >
+        ドキュメントを見る
+      </a>
+    </div>
+  </div>
+</section>
